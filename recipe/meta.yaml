@@ -3,7 +3,7 @@
 
 package:
   name: r-ggpointless
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 0b8b945f0a75bee9b36f44fc20aa803bb8d01e5e59251a2932f1efd6dd196822
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
